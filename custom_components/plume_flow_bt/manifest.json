@@ -1,0 +1,15 @@
+{
+  "domain": "plume_flow_bt",
+  "name": "Plume Labs Flow 2",
+  "documentation": "https://github.com/Moovan/flow_bt",
+  "requirements": ["bleak>=0.21.1"],
+  "dependencies": ["bluetooth"],
+  "codeowners": ["@Moohan"],
+  "config_flow": true,
+  "iot_class": "local_push",
+  "bluetooth": [
+    {
+      "name": "FLOW-*"
+    }
+  ]
+}
