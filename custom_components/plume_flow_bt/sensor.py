@@ -1,4 +1,5 @@
 """Sensor platform for Plume Labs Flow 2."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -23,6 +24,7 @@ from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
 from .const import DOMAIN
 from .coordinator import FlowBtDataCoordinator
+
 
 @dataclass
 class FlowBtSensorEntityDescription(SensorEntityDescription):

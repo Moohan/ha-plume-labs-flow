@@ -1,4 +1,5 @@
 """Config flow for Plume Labs Flow 2."""
+
 from __future__ import annotations
 
 import logging
@@ -14,7 +15,12 @@ from homeassistant.const import CONF_ADDRESS, CONF_NAME
 from homeassistant.core import callback
 from homeassistant.data_entry_flow import FlowResult
 
-from .const import DOMAIN, CONF_STREAMING, CONF_HISTORY_INTERVAL, DEFAULT_HISTORY_INTERVAL
+from .const import (
+    CONF_HISTORY_INTERVAL,
+    CONF_STREAMING,
+    DEFAULT_HISTORY_INTERVAL,
+    DOMAIN,
+)
 
 _LOGGER = logging.getLogger(__name__)
 
