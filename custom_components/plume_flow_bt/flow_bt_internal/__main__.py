@@ -5,7 +5,6 @@ import asyncio
 import logging
 
 from bleak import BleakScanner
-
 from flow_bt.client import Flow2Client
 
 logging.basicConfig(level=logging.ERROR)

@@ -1,18 +1,18 @@
 """Data coordinator for Plume Labs Flow 2."""
+
 from __future__ import annotations
 
 import logging
-import asyncio
 from datetime import timedelta
 from typing import Any
 
-from homeassistant.core import HomeAssistant
 from homeassistant.config_entries import ConfigEntry
+from homeassistant.core import HomeAssistant
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
 
+from .const import CONF_HISTORY_INTERVAL, CONF_STREAMING, DOMAIN
 from .flow_bt_internal.client import Flow2Client
 from .flow_bt_internal.protocol import decode_history_records
-from .const import DOMAIN, CONF_STREAMING, CONF_HISTORY_INTERVAL
 
 _LOGGER = logging.getLogger(__name__)
 
