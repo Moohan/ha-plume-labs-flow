@@ -124,7 +124,7 @@ class FlowBtSensor(CoordinatorEntity[FlowBtDataCoordinator], SensorEntity):
         self._attr_unique_id = f"{coordinator.address}_{description.key}"
         self._attr_device_info = {
             "identifiers": {(DOMAIN, coordinator.address)},
-            "name": entry_name := coordinator.entry.title,
+            "name": coordinator.entry.title,
             "manufacturer": "Plume Labs",
             "model": "Flow 2",
         }
